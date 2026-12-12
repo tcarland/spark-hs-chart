@@ -4,7 +4,7 @@ replicaCount: 1
 
 image:
   repository: quay.io/tcarland/spark
-  tag: v4.1.4-elara-2611.25
+  tag: v4.1.4-cyllene-2612.12
   pullPolicy: IfNotPresent
 
 imagePullSecrets: []
